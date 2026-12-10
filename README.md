@@ -12,7 +12,7 @@
 ---
 
 ## 🚀 About Me
-![GitHub Stats](https://github-readme-stats-eight-eta-53.vercel.app/api?username=Karthikeya0710&show_icons=true&theme=tokyonight)
+
 
 - 🎓 B.Tech CSE student at GITAM University
 - 📊 Interested in Data Analytics and Machine Learning
@@ -23,8 +23,6 @@
 ---
 
 ## 💻 Tech Stack
-![Top Languages](https://github-readme-stats-eight-eta-53.vercel.app/api/top-langs/?username=Karthikeya0710&layout=compact&theme=tokyonight)
-
 
 **Languages:** Python • SQL • C
 
@@ -33,7 +31,6 @@
 **Visualization:** Tableau • Power BI • Excel
 
 **Tools:** Git • GitHub • Jupyter Notebook • VS Code
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Karthikeya0710&theme=tokyo-night)
 
 ---
 
